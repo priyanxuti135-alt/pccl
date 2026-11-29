@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <title>PCCL – Purvanchal Creator Cricket League · Season 1</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Styles: one file per part of the page (keep this order) -->
+  <link rel="stylesheet" href="css/01-base.css">
+  <link rel="stylesheet" href="css/02-loader.css">
+  <link rel="stylesheet" href="css/03-header.css">
+  <link rel="stylesheet" href="css/04-hero.css">
+  <link rel="stylesheet" href="css/05-sliders.css">
+  <link rel="stylesheet" href="css/06-teams-captains.css">
+  <link rel="stylesheet" href="css/07-fixtures-table.css">
+  <link rel="stylesheet" href="css/08-content-cards.css">
+  <link rel="stylesheet" href="css/09-sponsors.css">
+  <link rel="stylesheet" href="css/10-footer.css">
+  <link rel="stylesheet" href="css/11-extras.css">
+  <link rel="stylesheet" href="css/12-influencers.css">
+  <link rel="stylesheet" href="css/13-registered.css">
+
+  <!-- Browser tab icon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+</head>
+
+<body>
+
+  <!-- ===================== LOADING SCREEN ===================== -->
+  <div id="intro">
+    <div class="lw"><img src="assets/loader-logo.png" alt="PCCL"><div class="ball"></div></div>
+    <div class="bar"><i></i></div>
+    <div class="s1">SEASON 1</div>
+  </div>
+
+
+  <!-- ===================== TOP: TICKER + NAVIGATION ===================== -->
+  <div class="top">
+    <!-- Ticker text comes from TICKER in js/data.js -->
+    <div class="tick"><div id="tickerText"></div></div>
+
+    <nav>
+      <div class="wrap">
+        <span class="wm">PCCL<i>.</i><small>S1</small></span>
+        <button id="menuBtn" aria-label="Menu">☰</button>
+        <div class="links" id="navLinks">
+          <a href="#about">About</a>
+          <a href="news.html">News</a>
+          <a href="#captains">Captains</a>
+          <a href="#fixtures">Fixtures</a>
+          <a href="#reels">Reels</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#sponsors">Sponsors</a>
+          <!-- data-link="register" → address set in LINKS (js/data.js) -->
+          <a class="btn" data-link="register">Register</a>
+        </div>
+      </div>
+    </nav>
+  </div>
+
+
+  <!-- ===================== HERO (first screen) ===================== -->
+  <header class="hero">
+    <div class="wrap">
+      <div>
+        <div class="pill"><b>SEASON 1</b> Varanasi · Uttar Pradesh · 2026</div>
+        <h1>Purvanchal Creator <em>Cricket League</em></h1>
+        <p class="d">Tennis-ball T10 cricket for Purvanchal’s digital creators and influencers — played in the city of ghats.</p>
+        <div class="cta">
+          <a class="btn" data-link="register">Register as a Player</a>
+          <a class="btn o" data-link="brochure">⬇ Download Brochure</a>
+          <a class="btn o" href="#teams">Explore Teams</a>
+        </div>
+      </div>
+
+      <!-- Match Centre card (teams come from the first FIXTURE) -->
+      <div class="mc">
+        <div class="hd"><span>MATCH CENTRE</span><b>SEASON 1</b></div>
+        <div class="vs" id="matchCentre"></div>
+        <div class="inf">
+          <div><b>TBA</b><span>Date</span></div>
+          <div><b>T10</b><span>Format</span></div>
+          <div><b>Varanasi</b><span>Venue</span></div>
+        </div>
+      </div>
+
+      <!-- 4 fact boxes -->
+      <div class="facts">
+        <div><b>T10</b><span>Fast, 10-over cricket</span></div>
+        <div><b>6</b><span>City teams of Purvanchal</span></div>
+        <div><b>6</b><span>Exclusive team owners</span></div>
+        <div><b>15K+</b><span>Followers to enter</span></div>
+      </div>
+    </div>
+  </header>
+
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about" class="rv">
+    <div class="wrap">
+      <div class="sh"><div><div class="eyebrow">About the league</div><h2>More than a match</h2></div></div>
+
+      <p class="lead about-text">Purvanchal Creator Cricket League (PCCL) brings the region’s digital creators and influencers onto one pitch — in Varanasi, the spiritual and cultural heart of Kashi. Six city teams — Banaras, Jaunpur, Gorakhpur, Ghazipur, Ballia and Mirzapur — play a tennis-ball T10 contest for the PCCL trophy. A celebration of digital influence, sportsmanship and brand collaboration.</p>
+
+      <!-- Filled from ABOUT_STEPS and ORGANIZERS in js/data.js -->
+      <div class="steps" id="steps"></div>
+      <div class="card about-meta" id="organizers"></div>
+      <div class="center-btn"><a class="btn o" href="about.html">Read more about PCCL →</a></div>
+    </div>
+  </section>
+
+
+  <!-- ===================== TEAMS (from TEAMS in data.js) ===================== -->
+  <section id="teams" class="alt rv">
+    <div class="wrap">
+      <div class="sh">
+        <div><div class="eyebrow">Season 1 · Swipe →</div><h2>The six teams</h2></div>
+        <div class="arrows" data-s="teamGrid"><button class="p">‹</button><button class="n">›</button></div>
+      </div>
+      <div class="track" id="teamGrid"></div>
+    </div>
+  </section>
+
+
+  <!-- ===================== CAPTAINS (from CAPTAINS in data.js) ===================== -->
+  <section id="captains" class="rv">
+    <div class="wrap">
+      <div class="sh">
+        <div><div class="eyebrow">Season 1 · Swipe →</div><h2>Team captains</h2></div>
+        <div class="arrows" data-s="capGrid"><button class="p">‹</button><button class="n">›</button></div>
+      </div>
+      <div class="track" id="capGrid"></div>
+    </div>
+  </section>
+
+
+  <!-- ===================== FIXTURES (from FIXTURES in data.js) ===================== -->
+  <section id="fixtures" class="alt rv">
+    <div class="wrap">
+      <div class="sh"><div><div class="eyebrow">Match schedule</div><h2>Fixtures</h2></div></div>
+      <div id="fixtures-list"></div>
+    </div>
+  </section>
+
+
+  <!-- ===================== POINTS TABLE ===================== -->
+  <section id="table" class="rv">
+    <div class="wrap">
+      <div class="sh"><div><div class="eyebrow">League standings</div><h2>Points table</h2></div></div>
+      <div class="tw">
+        <table>
+          <thead><tr><th>#</th><th>TEAM</th><th>P</th><th>W</th><th>L</th><th>NRR</th><th>PTS</th></tr></thead>
+          <tbody id="pointsBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================== REELS (from REELS in data.js) ===================== -->
+  <section id="reels" class="alt rv">
+    <div class="wrap">
+      <div class="sh">
+        <div><div class="eyebrow">Social media</div><h2>PCCL reels</h2></div>
+        <div class="arrows" data-s="reelGrid"><button class="p">‹</button><button class="n">›</button></div>
+      </div>
+      <div class="track" id="reelGrid"></div>
+    </div>
+  </section>
+
+
+  <!-- ===================== GALLERY (from GALLERY in data.js) ===================== -->
+  <section id="gallery" class="rv">
+    <div class="wrap">
+      <div class="sh">
+        <div><div class="eyebrow">Photos</div><h2>Season 1 gallery</h2></div>
+        <div class="arrows" data-s="galGrid"><button class="p">‹</button><button class="n">›</button></div>
+      </div>
+      <div class="track" id="galGrid"></div>
+    </div>
+  </section>
+
+
+  <!-- ===================== AWARDS ===================== -->
+  <section id="awards" class="alt rv">
+    <div class="wrap">
+      <div class="sh"><div><div class="eyebrow">Recognition</div><h2>Awards</h2></div></div>
+      <div class="aw" id="awardsGrid"></div>
+
+      <h3 class="sub-title">On-ground fan experience</h3>
+      <div id="fanChips"></div>
+
+      <h3 class="sub-title gap">Media &amp; digital reach</h3>
+      <div id="mediaChips"></div>
+    </div>
+  </section>
+
+
+  <!-- ===================== SPONSORS (from SPONSORS in data.js) ===================== -->
+  <section id="sponsors" class="rv">
+    <div class="wrap">
+      <div class="sh"><div><div class="eyebrow">Our partners</div><h2>Sponsors</h2></div></div>
+      <div id="sponsorsList"></div>
+    </div>
+  </section>
+
+
+  <!-- ===================== LEADERSHIP (from LEADERS in data.js) ===================== -->
+  <section class="alt rv">
+    <div class="wrap">
+      <div class="sh">
+        <div><div class="eyebrow">Leadership · Swipe →</div><h2>The minds behind PCCL</h2></div>
+        <div class="arrows" data-s="leaders"><button class="p">‹</button><button class="n">›</button></div>
+      </div>
+      <div class="track" id="leaders"></div>
+    </div>
+  </section>
+
+
+  <!-- ===================== INFLUENCERS (from INFLUENCERS in data.js) ===================== -->
+  <section id="creators" class="rv">
+    <div class="wrap">
+      <div class="sh">
+        <div><div class="eyebrow">Helping creators · Swipe →</div><h2>Influencers mind behind PCCL</h2></div>
+        <div class="arrows" data-s="influencers"><button class="p">‹</button><button class="n">›</button></div>
+      </div>
+      <div class="track" id="influencers"></div>
+    </div>
+  </section>
+
+
+  <!-- ===================== REGISTERED INFLUENCERS (from REGISTERED in data.js) ===================== -->
+  <section id="registered" class="alt rv">
+    <div class="wrap">
+      <div class="sh">
+        <div><div class="eyebrow">Season 1 · <span id="regCount">0</span> creators registered</div><h2>Registered influencers</h2></div>
+      </div>
+      <!-- auto-scrolling strip: cards are repeated by js/render.js so the loop never shows a gap -->
+      <div class="reg-marquee"><div class="reg-track" id="registeredGrid"></div></div>
+    </div>
+  </section>
+
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <img class="flogo" alt="PCCL – Purvanchal Creator Cricket League" src="assets/pccl-logo.png">
+    <div class="fs" id="socialIcons"></div><!-- from SOCIAL in js/data.js -->
+    Purvanchal Creator Cricket League · Season 1 · 2026<br>
+    Copyright © 2026 PCCL. All rights reserved.
+    <div class="dby">Designed by <a href="https://www.instagram.com/kashicorepr?avpt=cjlwcmxxajMyajJ3" target="_blank" rel="noopener"><b>Kashicore</b></a></div>
+  </footer>
+
+
+  <!-- ===================== SCRIPTS (keep this order) ===================== -->
+  <script src="js/data.js"></script>   <!-- 1. all your content -->
+  <script src="js/media-manifest.js"></script> <!-- generated folder media list -->
+  <script src="js/icons.js"></script>  <!-- 2. icon drawings -->
+  <script src="js/utils.js"></script>  <!-- 3. helpers -->
+  <script src="js/render.js"></script> <!-- 4. builds sections from data -->
+  <script src="js/ui.js"></script>     <!-- 5. sliders, menu, loader -->
+  <script src="js/main.js"></script>   <!-- 6. starts everything -->
+</body>
+</html>

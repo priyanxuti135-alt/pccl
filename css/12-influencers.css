@@ -1,0 +1,128 @@
+/* ==========================================================
+   INFLUENCERS – "Influencers mind behind PCCL" cards
+   (colour of each card comes from SETTINGS.teamColors in data.js)
+========================================================== */
+
+.inf {
+  width: min(76vw, 262px);
+  padding: 0;
+  overflow: hidden;
+  border-left: 4px solid var(--c);
+  border-radius: 18px;
+}
+
+.inf .pic {
+  aspect-ratio: 9 / 10;
+  background: var(--alt);
+  overflow: hidden;
+}
+.inf .pic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+}
+.inf .nophoto {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  font: 700 64px Oswald;
+  color: var(--c);
+  background: color-mix(in srgb, var(--c) 12%, #fff);
+}
+
+.inf .b {
+  padding: 14px 16px 18px;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--c) 7%, #fff), #fff);
+}
+.inf h3 {
+  font-size: 20px;
+  color: var(--c);
+  margin-bottom: 2px;
+}
+.inf p {
+  font-size: 14px;
+  color: var(--mut);
+  margin-bottom: 10px;
+}
+.inf .ig {
+  color: var(--c);
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+}
+.inf .ig:hover { text-decoration: underline; }
+
+@media (max-width: 560px) {
+  #creators {
+    padding: 36px 0;
+  }
+
+  #creators .sh {
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+
+  #creators .eyebrow {
+    margin-bottom: 4px;
+    font-size: 9px;
+    letter-spacing: .12em;
+  }
+
+  #creators h2 {
+    max-width: 245px;
+    font-size: 20px;
+  }
+
+  #creators h2::after {
+    width: 40px;
+    height: 3px;
+    margin-top: 7px;
+  }
+
+  #creators .arrows {
+    gap: 5px;
+  }
+
+  #creators .arrows button {
+    width: 32px;
+    height: 32px;
+    font-size: 16px;
+  }
+
+  #creators .track {
+    gap: 10px;
+    padding: 3px 8px 10px;
+    margin: 0 -8px;
+  }
+
+  .inf {
+    width: min(48vw, 190px);
+    border-left-width: 3px;
+    border-radius: 14px;
+  }
+
+  .inf .b {
+    padding: 9px 11px 11px;
+  }
+
+  .inf h3 {
+    font-size: 15px;
+  }
+
+  .inf p {
+    margin-bottom: 5px;
+    font-size: 11.5px;
+  }
+
+  .inf .ig {
+    font-size: 11.5px;
+  }
+
+  .inf .nophoto {
+    font-size: 48px;
+  }
+}

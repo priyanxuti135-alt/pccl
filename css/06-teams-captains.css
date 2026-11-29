@@ -1,0 +1,278 @@
+/* ==========================================================
+   TEAM CARDS + CAPTAIN CARDS
+========================================================== */
+
+.team {
+  width: min(74vw,260px);
+  padding: 0;
+  overflow: hidden;
+  border-top: 4px solid var(--c);
+}
+
+.team .top2 {
+  padding: 22px 16px 10px;
+  text-align: center;
+  background: linear-gradient(180deg,color-mix(in srgb,var(--c) 12%,#fff),#fff);
+}
+
+.team .top2 .cr {
+  width: 72px;
+  height: 72px;
+  font-size: 32px;
+}
+
+.team img.ph {
+  width: 100%;
+  aspect-ratio: 16/10;
+  object-fit: cover;
+  display: block;
+}
+
+.team .b {
+  padding: 6px 16px 18px;
+  text-align: center;
+}
+
+.team .n {
+  font: 600 10.5px Poppins;
+  letter-spacing: .2em;
+  color: var(--c);
+}
+
+.team h3 {
+  font-size: 19px;
+  margin: 4px 0;
+}
+
+.team p {
+  font-size: 12.5px;
+  color: var(--mut);
+}
+
+.team .kv {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--ln);
+  font-size: 12px;
+  color: var(--mut);
+  text-align: left;
+  gap: 8px;
+}
+
+.team .kv b {
+  display: block;
+  color: var(--ink);
+  font-size: 12.5px;
+}
+
+.cap {
+  width: min(76vw,270px);
+  padding: 0;
+  overflow: hidden;
+}
+
+.cap .im {
+  height: 300px;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(160deg,var(--c),color-mix(in srgb,var(--c) 45%,#0f172a));
+}
+
+.cap .im .wmk {
+  position: absolute;
+  top: 6px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font: 700 82px/1 Oswald;
+  color: #fff;
+  opacity: .16;
+  text-transform: uppercase;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.cap .im .jn {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  font: 700 26px Oswald;
+  color: #fff;
+  z-index: 2;
+}
+
+.cap .im .cb {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: #fff;
+  color: var(--c);
+  font: 700 10.5px Poppins;
+  letter-spacing: .14em;
+  padding: 3px 10px;
+  border-radius: 99px;
+  z-index: 2;
+}
+
+.cap .im img,
+.cap .im svg {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 92%;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: bottom;
+  z-index: 1;
+}
+
+.cap .b {
+  padding: 14px 16px 16px;
+  background: #fff;
+  position: relative;
+  z-index: 2;
+}
+
+.cap .role {
+  font: 600 10.5px Poppins;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--c);
+}
+
+.cap h3 {
+  font-size: 21px;
+  margin: 3px 0 12px;
+}
+
+.cap .st {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 6px;
+  text-align: center;
+}
+
+.cap .st div {
+  background: var(--alt);
+  border-radius: 10px;
+  padding: 8px 2px;
+}
+
+.cap .st b {
+  display: block;
+  font: 600 14px Oswald;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.cap .st span {
+  font-size: 10px;
+  color: var(--mut);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 560px) {
+  #captains {
+    padding: 36px 0;
+  }
+
+  #captains .sh {
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+
+  #captains .eyebrow {
+    margin-bottom: 4px;
+    font-size: 9px;
+    letter-spacing: .12em;
+  }
+
+  #captains h2 {
+    max-width: 230px;
+    font-size: 20px;
+  }
+
+  #captains h2::after {
+    width: 40px;
+    height: 3px;
+    margin-top: 7px;
+  }
+
+  #captains .arrows {
+    gap: 5px;
+  }
+
+  #captains .arrows button {
+    width: 32px;
+    height: 32px;
+    font-size: 16px;
+  }
+
+  #captains .track {
+    gap: 10px;
+    padding: 3px 8px 10px;
+    margin: 0 -8px;
+  }
+
+  .cap {
+    width: min(58vw, 210px);
+    border-radius: 14px;
+  }
+
+  .cap .im {
+    height: 210px;
+  }
+
+  .cap .im .wmk {
+    top: 8px;
+    font-size: 58px;
+  }
+
+  .cap .im .jn {
+    top: 9px;
+    right: 10px;
+    font-size: 18px;
+  }
+
+  .cap .im .cb {
+    top: 9px;
+    left: 9px;
+    padding: 3px 7px;
+    font-size: 8px;
+  }
+
+  .cap .b {
+    padding: 9px 10px 10px;
+  }
+
+  .cap .role {
+    font-size: 8.5px;
+  }
+
+  .cap h3 {
+    margin: 2px 0 8px;
+    font-size: 16px;
+  }
+
+  .cap .st {
+    gap: 4px;
+  }
+
+  .cap .st div {
+    padding: 6px 1px;
+    border-radius: 7px;
+  }
+
+  .cap .st b {
+    font-size: 11px;
+  }
+
+  .cap .st span {
+    font-size: 7.5px;
+  }
+}

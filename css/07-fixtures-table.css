@@ -1,0 +1,133 @@
+/* ==========================================================
+   FIXTURES LIST + POINTS TABLE
+========================================================== */
+
+.fx {
+  display: grid;
+  grid-template-columns: 90px 1fr auto 1fr;
+  gap: 10px;
+  align-items: center;
+  padding: 14px 16px;
+  background: #fff;
+  border: 1px solid var(--ln);
+  border-radius: 14px;
+  margin-bottom: 10px;
+}
+
+.fx .st2 {
+  font: 600 10.5px Poppins;
+  letter-spacing: .14em;
+  color: var(--or);
+  text-transform: uppercase;
+}
+
+.fx .tm {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font: 600 15px Oswald;
+  text-transform: uppercase;
+}
+
+.fx .tm.r {
+  justify-content: flex-end;
+  text-align: right;
+}
+
+.fx .cr {
+  width: 34px;
+  height: 34px;
+  font-size: 16px;
+  margin: 0;
+  border-radius: 10px 10px 16px 16px;
+  flex: none;
+}
+
+.fx .vsx {
+  font: 600 13px Oswald;
+  color: var(--mut);
+  text-align: center;
+}
+
+.fx .dt {
+  grid-column: 1/-1;
+  font-size: 12px;
+  color: var(--mut);
+  border-top: 1px dashed var(--ln);
+  padding-top: 8px;
+}
+
+@media (max-width:600px) {
+  .fx {
+    grid-template-columns: 1fr auto 1fr;
+  }
+  .fx .st2 {
+    grid-column: 1/-1;
+  }
+  .fx .tm {
+    font-size: 13px;
+    flex-direction: column;
+    text-align: center;
+    gap: 4px;
+  }
+  .fx .tm.r {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+.tw {
+  overflow-x: auto;
+  border: 1px solid var(--ln);
+  border-radius: 16px;
+  background: #fff;
+}
+
+table {
+  width: 100%;
+  min-width: 480px;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+
+th {
+  background: var(--ink);
+  color: #fff;
+  font: 600 11.5px Poppins;
+  letter-spacing: .1em;
+  padding: 12px 10px;
+  text-align: center;
+}
+
+td {
+  padding: 12px 10px;
+  text-align: center;
+  border-top: 1px solid var(--ln);
+}
+
+th:nth-child(2),
+td:nth-child(2) {
+  text-align: left;
+}
+
+td:nth-child(2) {
+  font: 600 14px Oswald;
+  text-transform: uppercase;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+td .cr {
+  width: 26px;
+  height: 26px;
+  font-size: 13px;
+  margin: 0;
+  border-radius: 8px 8px 12px 12px;
+  flex: none;
+}
+
+td:last-child {
+  font-weight: 700;
+  color: var(--or);
+}

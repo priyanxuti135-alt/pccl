@@ -1,0 +1,144 @@
+/* ==========================================================
+   TOP TICKER + NAVIGATION BAR
+   Orange scrolling strip, logo text, menu links, mobile hamburger menu.
+========================================================== */
+
+.top {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 60;
+  padding-top: env(safe-area-inset-top,0px);
+  background: #fff;
+}
+
+.tick {
+  background: var(--or);
+  color: #fff;
+  overflow: hidden;
+  white-space: nowrap;
+  font: 600 11.5px Poppins;
+  letter-spacing: .08em;
+  height: 28px;
+  line-height: 28px;
+}
+
+.tick div {
+  display: inline-block;
+  padding-left: 100%;
+  animation: mq 32s linear infinite;
+}
+
+.tick span {
+  margin: 0 26px;
+}
+
+.tick span::before {
+  content: "🏏 ";
+}
+
+@keyframes mq {
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+nav {
+  border-bottom: 1px solid var(--ln);
+}
+
+nav .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 56px;
+}
+
+.wm {
+  font: 700 22px Oswald;
+  letter-spacing: .12em;
+}
+
+.wm i {
+  font-style: normal;
+  color: var(--or);
+}
+
+.wm small {
+  font: 600 10px Poppins;
+  letter-spacing: .15em;
+  background: var(--lime);
+  border-radius: 5px;
+  padding: 2px 6px;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+
+.links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.links a {
+  color: var(--mut);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+}
+
+.links a:hover {
+  color: var(--or);
+}
+
+.links .btn {
+  color: #fff;
+  padding: 8px 18px;
+}
+
+#menuBtn {
+  display: none;
+  background: none;
+  border: 1px solid var(--ln);
+  border-radius: 10px;
+  width: 40px;
+  height: 40px;
+  font-size: 19px;
+  cursor: pointer;
+}
+
+@media (max-width:900px) {
+  #menuBtn {
+    display: block;
+  }
+  .links {
+    position: fixed;
+    top: calc(84px + env(safe-area-inset-top,0px));
+    left: 0;
+    right: 0;
+    background: #fff;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 4px 16px 16px;
+    border-bottom: 1px solid var(--ln);
+    transform: translateY(-140%);
+    transition: .35s;
+    z-index: -1;
+  }
+  .links.open {
+    transform: none;
+  }
+  .links a {
+    padding: 13px 0;
+    border-bottom: 1px solid var(--ln);
+    font-size: 14px;
+  }
+  .links .btn {
+    margin-top: 12px;
+    text-align: center;
+  }
+}

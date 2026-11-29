@@ -1,0 +1,69 @@
+/* ==========================================================
+   SWIPE SLIDERS
+   Arrow buttons, scroll tracks and dots used by Teams, Captains, Reels, Gallery, Leaders.
+========================================================== */
+
+.arrows {
+  display: flex;
+  gap: 8px;
+  flex: none;
+}
+
+.arrows button {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid var(--ln);
+  background: #fff;
+  font-size: 20px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.arrows button:hover {
+  background: var(--or);
+  color: #fff;
+  border-color: var(--or);
+}
+
+.track {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 4px 16px 14px;
+  margin: 0 -16px;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  cursor: grab;
+}
+
+.track::-webkit-scrollbar {
+  display: none;
+}
+
+.track>* {
+  scroll-snap-align: start;
+  flex: none;
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.dots i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ccd1da;
+  transition: .3s;
+}
+
+.dots i.on {
+  width: 22px;
+  border-radius: 5px;
+  background: var(--or);
+}
